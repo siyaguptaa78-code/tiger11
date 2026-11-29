@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with goal difference calculators, Champions League guides, Premier League rules, tennis scoring, and match insights.
+          Stay updated with Premier League guides, goal difference calculators, Champions League formats, tennis scoring, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Premier League 2026-27 Guide */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+            <div className={styles.content}>
+              <h3>Premier League 2026–27 Guide</h3>
+              <p className={styles.cardDesc}>
+                Complete season guide: 20 clubs, stadiums, managers, stop-clock countdown rules, European qualification spots, and Indian IST fixture telecast slots.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/premier-league-2026-27-guide-teams-fixtures-format/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Goal Difference and League Table Calculator */}
           <div className={styles.card}>
             <div className={styles.icon}>🧮</div>
