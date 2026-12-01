@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Premier League guides, goal difference calculators, Champions League formats, tennis scoring, and match insights.
+          Stay updated with Indian Super League guides, Premier League previews, goal difference calculators, Champions League formats, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Indian Super League (ISL) Guide */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🇮🇳</div>
+            <div className={styles.content}>
+              <h3>Indian Super League (ISL) Complete Guide</h3>
+              <p className={styles.cardDesc}>
+                Everything about the ISL: League Shield vs. ISL Cup playoff format, all 13 clubs &amp; stadiums, 2014–2025 winners history, and the four-foreigner rule.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/indian-super-league-isl-guide-teams-format-winners/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Premier League 2026-27 Guide */}
           <div className={styles.card}>
             <div className={styles.icon}>🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
