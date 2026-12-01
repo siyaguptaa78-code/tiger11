@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Indian Super League guides, Premier League previews, goal difference calculators, Champions League formats, and match insights.
+          Stay updated with Pro Kabaddi League records, ISL guides, Premier League previews, goal difference calculators, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Pro Kabaddi League (PKL) Guide */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🤼</div>
+            <div className={styles.content}>
+              <h3>Pro Kabaddi League (PKL) Complete Guide</h3>
+              <p className={styles.cardDesc}>
+                All 12 PKL franchises, Do-or-Die &amp; Super Tackle rules, Season 1–12 champions list, and verified career raid/tackle records.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/pro-kabaddi-league-pkl-guide-teams-rules-records/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Indian Super League (ISL) Guide */}
           <div className={styles.card}>
             <div className={styles.icon}>🇮🇳</div>
