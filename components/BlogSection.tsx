@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Pro Kabaddi League records, ISL guides, Premier League previews, goal difference calculators, and match insights.
+          Stay updated with football tactical formations, Pro Kabaddi League records, ISL guides, Premier League previews, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Football Positions & Formations */}
+          <div className={styles.card}>
+            <div className={styles.icon}>📐</div>
+            <div className={styles.content}>
+              <h3>Football Positions &amp; Formations Explained</h3>
+              <p className={styles.cardDesc}>
+                How 4-3-3, 4-4-2, and 3-5-2 shape a match: tactical roles from GK to Striker, midfield overloads, strengths, vulnerabilities, and in-game shifts.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/football-positions-and-formations-explained-4-3-3-4-4-2-3-5-2/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Pro Kabaddi League (PKL) Guide */}
           <div className={styles.card}>
             <div className={styles.icon}>🤼</div>
