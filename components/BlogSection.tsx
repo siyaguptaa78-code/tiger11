@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with football tactical formations, Pro Kabaddi League records, ISL guides, Premier League previews, and match insights.
+          Stay updated with La Liga vs Premier League guides, tactical formations, Pro Kabaddi League records, ISL guides, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: La Liga vs Premier League */}
+          <div className={styles.card}>
+            <div className={styles.icon}>⚖️</div>
+            <div className={styles.content}>
+              <h3>La Liga vs Premier League: Key Differences</h3>
+              <p className={styles.cardDesc}>
+                Comparing Europe&apos;s top two leagues: playing tempo, tiebreakers (Goal Difference vs. Head-to-Head), PSR vs. Squad Cost Limit, and IST kickoff windows.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/la-liga-vs-premier-league-key-differences-for-fans/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Football Positions & Formations */}
           <div className={styles.card}>
             <div className={styles.icon}>📐</div>
