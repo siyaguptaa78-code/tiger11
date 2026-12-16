@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with La Liga vs Premier League guides, tactical formations, Pro Kabaddi League records, ISL guides, and match insights.
+          Stay updated with sports glossaries, La Liga vs Premier League guides, tactical formations, Pro Kabaddi League records, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Sports Terms Glossary */}
+          <div className={styles.card}>
+            <div className={styles.icon}>📖</div>
+            <div className={styles.content}>
+              <h3>Sports Terms Glossary: 4 Sports Explained</h3>
+              <p className={styles.cardDesc}>
+                Plain-English glossary of football, cricket, tennis, and kabaddi terms: offside, VAR, LBW, NRR, deuce, tiebreaks, raids, and super tackles.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/tiger365-id-sports-terms-glossary/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: La Liga vs Premier League */}
           <div className={styles.card}>
             <div className={styles.icon}>⚖️</div>
