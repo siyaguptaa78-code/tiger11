@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with sports glossaries, La Liga vs Premier League guides, tactical formations, Pro Kabaddi League records, and match insights.
+          Stay updated with Grand Slam tennis comparisons, sports glossaries, La Liga vs Premier League guides, tactical formations, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Grand Slam Differences */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🎾</div>
+            <div className={styles.content}>
+              <h3>Grand Slam Differences: All 4 Majors</h3>
+              <p className={styles.cardDesc}>
+                Compare surfaces, seasons, ball brands, line-calling rules, roofed courts, and 2026 champions across Wimbledon, US Open, French Open, and Australian Open.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/grand-slam-differences/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Sports Terms Glossary */}
           <div className={styles.card}>
             <div className={styles.icon}>📖</div>
