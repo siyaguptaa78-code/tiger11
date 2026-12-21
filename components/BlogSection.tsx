@@ -9,10 +9,42 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Grand Slam tennis comparisons, sports glossaries, La Liga vs Premier League guides, tactical formations, and match insights.
+          Stay updated with Indian football legends, Men&apos;s Grand Slam records, surface comparisons, sports glossaries, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Top Indian Footballers of All Time */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🇮🇳</div>
+            <div className={styles.content}>
+              <h3>Top Indian Footballers of All Time</h3>
+              <p className={styles.cardDesc}>
+                India&apos;s all-time football legends: 1950s–60s Golden Era &amp; 1956 Olympic run, Bhaichung Bhutia vs. Sunil Chhetri records, and FIFA cap rules.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/top-indian-footballers-of-all-time/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* Card: Men's Grand Slam Winners List */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🏆</div>
+            <div className={styles.content}>
+              <h3>Men&apos;s Grand Slam Winners List &amp; Records</h3>
+              <p className={styles.cardDesc}>
+                All-time men&apos;s Grand Slam singles leaders (Djokovic 24, Nadal 22, Federer 20), Open Era vs Amateur context, 2020–2026 champions, and Career Grand Slams.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/grand-slam-winners-list-mens-tennis-cricket-id-online-bet/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Grand Slam Differences */}
           <div className={styles.card}>
             <div className={styles.icon}>🎾</div>
