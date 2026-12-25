@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Indian football legends, Men&apos;s Grand Slam records, surface comparisons, sports glossaries, and match insights.
+          Stay updated with India&apos;s Olympics medal records, football legends, Men&apos;s Grand Slam stats, sports glossaries, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Olympics Medal Table */}
+          <div className={styles.card}>
+            <div className={styles.icon}>🏅</div>
+            <div className={styles.content}>
+              <h3>Olympics Medal Table: India&apos;s Best</h3>
+              <p className={styles.cardDesc}>
+                India&apos;s 41 Summer Olympic medals (1900–2024): Tokyo 2020 vs Paris 2024 &amp; London 2012 highs, hockey &amp; shooting legacies, and top athletes.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/olympics-medal-table-india-best-performances/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Top Indian Footballers of All Time */}
           <div className={styles.card}>
             <div className={styles.icon}>🇮🇳</div>
