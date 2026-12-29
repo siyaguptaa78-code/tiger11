@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with India&apos;s Olympics medal records, football legends, Men&apos;s Grand Slam stats, sports glossaries, and match insights.
+          Stay updated with fantasy football beginner tips, India&apos;s Olympics medal records, football legends, Men&apos;s Grand Slam stats, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Fantasy Football Tips for Beginners */}
+          <div className={styles.card}>
+            <div className={styles.icon}>⚽</div>
+            <div className={styles.content}>
+              <h3>Fantasy Football Tips for Beginners</h3>
+              <p className={styles.cardDesc}>
+                Master fantasy scoring rules, £100m 15-player budget allocation, 3-step captaincy selection, and avoiding common transfer mistakes.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/fantasy-football-tips-beginners/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Olympics Medal Table */}
           <div className={styles.card}>
             <div className={styles.icon}>🏅</div>
