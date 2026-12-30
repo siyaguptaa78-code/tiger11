@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with fantasy football beginner tips, India&apos;s Olympics medal records, football legends, Men&apos;s Grand Slam stats, and match insights.
+          Stay updated with Premier League winners history, fantasy football beginner tips, India&apos;s Olympics medal records, football legends, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Premier League Winners List */}
+          <div className={styles.card}>
+            <div className={styles.icon}>👑</div>
+            <div className={styles.content}>
+              <h3>Premier League Winners List Since 1992</h3>
+              <p className={styles.cardDesc}>
+                Every Premier League champion, runner-up, and winning manager across 34 seasons (1992–2026), plus Fergie, Guardiola, and Invincibles records.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/premier-league-winners-list-since-1992/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Fantasy Football Tips for Beginners */}
           <div className={styles.card}>
             <div className={styles.icon}>⚽</div>
