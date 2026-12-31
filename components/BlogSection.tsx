@@ -9,10 +9,26 @@ export default function BlogSection() {
           Latest <span>Sports & Gaming Blogs</span>
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          Stay updated with Premier League winners history, fantasy football beginner tips, India&apos;s Olympics medal records, football legends, and match insights.
+          Stay updated with Premier League Golden Boot winners, PL title history, fantasy football tips, India&apos;s Olympics medal records, and match insights.
         </p>
 
         <div className={styles.grid}>
+          {/* Card: Premier League Golden Boot Winners */}
+          <div className={styles.card}>
+            <div className={styles.icon}>👟</div>
+            <div className={styles.content}>
+              <h3>Premier League Golden Boot Winners</h3>
+              <p className={styles.cardDesc}>
+                Complete list of Golden Boot winners (1992–2026), Henry &amp; Salah&apos;s joint 4-trophy record, Haaland&apos;s 36-goal mark, and shared award rules.
+              </p>
+              <div className={styles.btnWrapper}>
+                <Link href="/premier-league-golden-boot-winners/" className={styles.moreBtn}>
+                  Show More
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Card: Premier League Winners List */}
           <div className={styles.card}>
             <div className={styles.icon}>👑</div>
